@@ -1,0 +1,26 @@
+[Activities][LastVirtualDesktop]
+491079cd-dd6c-46ab-ad04-bf45ab74a774=ecfc50a6-d671-41dc-ac45-b485ed2d1e42
+
+[Desktops]
+Id_1=ecfc50a6-d671-41dc-ac45-b485ed2d1e42
+Id_2=7806bd4f-9fd1-4242-9374-9997bc231b32
+Name_1=Browser
+Name_2=VS Code \s
+Number=2
+Rows=1
+
+[Tiling]
+padding=4
+
+[Tiling][307ea03d-47b9-5fdc-97b1-a5d5fd971fdd]
+tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
+
+[Tiling][d765d079-e415-5c31-a903-469319e379a6]
+tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
+
+[Xwayland]
+Scale=1.4
+
+[org.kde.kdecoration2]
+library=org.kde.kwin.aurorae
+theme=__aurorae__svg__blackglass
